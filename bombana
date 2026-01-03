@@ -1,0 +1,749 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta http-equiv="X-UA-Compatible" content="ie=edge">
+   <!-- Page Title -->
+   <title>Politeknik Bombana</title>
+   <!-- Favicon -->
+   <link rel="icon" href="favicon.ico" />
+   <!---IcoFont Icon font-->
+   <link rel="stylesheet" href="assetslanding/css/icofont.min.css">
+   <!-- Bootsrap CSS -->
+   <link rel="stylesheet" href="assetslanding/css/bootstrap.min.css">
+   <!-- Animate CSS -->
+   <link href="assetslanding/css/animate.min.css" rel="stylesheet">
+   <!-- Swiper CSS -->
+   <link rel="stylesheet" href="assetslanding/css/swiper.min.css">
+   <!-- Theme Style -->
+   <link rel="stylesheet" href="assetslanding/css/style.css">
+   <link rel="stylesheet" href="assetslanding/css/gredients/granduer.css"> <!-- Default color version -->
+   <link rel="stylesheet" href="assetslanding/css/typography/poppins-quciksland.css"> <!-- Default typography version -->
+   <!--  Template gredient BG -->
+   <!-- <link href="css/gredients/black.css" rel="stylesheet"> -->
+   <!-- <link href="css/gredients/blue.css" rel="stylesheet"> -->
+   <!-- <link href="css/gredients/granduer.css" rel="stylesheet"> -->
+   <!-- <link href="css/gredients/purple.css" rel="stylesheet"> -->
+   <!-- <link href="css/gredients/red.css" rel="stylesheet"> -->
+   <!-- <link href="css/gredients/yellow.css" rel="stylesheet"> -->
+   <!--  Template SVG BG -->
+   <!-- <link href="css/svg/circle.css" rel="stylesheet"> -->
+   <!-- <link href="css/svg/circle-2.css" rel="stylesheet"> -->
+   <!-- <link href="css/svg/hexagon.css" rel="stylesheet"> -->
+   <!-- <link href="css/svg/hexagon-2.css" rel="stylesheet"> -->
+   <!-- <link href="css/svg/stripe.css" rel="stylesheet"> -->
+   <!-- <link href="css/svg/stripe-2.css" rel="stylesheet"> -->
+   <!--  Template Flat BG -->
+   <!-- <link href="css/colors/sky.css" rel="stylesheet"> -->
+   <!-- <link href="css/colors/brown.css" rel="stylesheet"> -->
+   <!-- <link href="css/colors/green.css" rel="stylesheet"> -->
+   <!-- <link href="css/colors/orange.css" rel="stylesheet"> -->
+   <!-- <link href="css/colors/pink.css" rel="stylesheet"> -->
+   <!-- <link href="css/colors/olive.css" rel="stylesheet"> -->
+   <!--  Template Typography -->
+   <!-- <link href="css/typography/josefin-ptserif.css" rel="stylesheet"> -->
+   <!-- <link href="css/typography/montsarat-opensans.css" rel="stylesheet"> -->
+   <!-- <link href="css/typography/poppins-quciksland.css" rel="stylesheet"> -->
+   <!-- <link href="css/typography/ubuntu-sourcesanse.css" rel="stylesheet"> -->
+   <!-- <link href="css/typography/varela-roboto.css" rel="stylesheet"> -->
+</head>
+
+<body data-spy="scroll" data-target="#navbarCodeply" data-offset="70">
+   <!-- ========== Preloader Start ========== -->
+   <div class="loader-wrapper">
+      <div class="loader"></div>
+   </div>
+   <!-- ========== Preloader End ========== -->
+   <!-- ========== Header Nav Start ========== -->
+   <header id="home">
+      <nav class="navbar navbar-inverse navbar-expand-lg header-nav fixed-top light-header">
+         <div class="container">
+            <a class="navbar-brand" href="index.php">
+               <img src="assetslanding/img/Logo Polina Putih 3.png" alt=""> <!-- Add your logo here -->
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCodeply">
+               <i class="icofont-navigation-menu"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCodeply">
+               <ul class="nav navbar-nav ml-auto">
+                  <li><a class="nav-link" href="#home">Home</a> </li>
+                  <li><a class="nav-link" href="#berita">Berita</a></li>
+                  <li><a class="nav-link" href="#galeri">Galeri</a></li>
+                  <li><a class="nav-link" href="#kerjasama">Kerjasama</a></li>
+                  <li>
+                     <a class="nav-link" href="#prodi">Prodi</a>
+                     <span class="sub-menu-toggle" role="navigation" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        <i class="icofont-rounded-down"></i>
+                     </span>
+                     <ul class="sub-menu">
+                        <li><a href="#tpi">Teknologi Pembenihan Ikan</a></li>
+                        <li><a href="#trkbg">Teknologi Rekayasa Konstruksi Bangunan Gedung</a></li>
+                        <li><a href="#trki">Teknologi Rekayasa Kimia Industri</a></li>
+                        <li><a href="#asp">Akuntansi Sektor Publik</a></li>
+                        <li><a href="#bi">Bisnis Digital</a></li>
+                        <li><a href="#pp">Pengelolaan Perkebunan</a></li>
+                        <li><a href="#perpi">Peradilan Pidana</a></li>
+                     </ul>
+                  </li>
+                  <li><a class="nav-link" href="#keunggulan">Keunggulan</a></li>
+                  <li><a class="nav-link" href="#kontak">Kontak</a></li>
+               </ul>
+               <!-- End navigation -->
+            </div>
+         </div>
+      </nav>
+   </header>
+   <!-- ========== Header Nav End ========== -->
+   <!-- ========== Hero Start ========== -->
+   <section class="hero-area circle-wrap">
+      <div class="circle x1"></div>
+      <div class="circle x2"></div>
+      <div class="circle x3"></div>
+      <div class="circle x4"></div>
+      <div class="circle x5"></div>
+      <!-- End circle -->
+      <div class="container">
+         <div class="row full-height align-items-center">
+            <div class="col-md-6 p-100px-t p-50px-b md-p-10px-b">
+               <h2 class="text-capitalize m-25px-b">Sukses Kita Bersama <br>Politeknik Bombana</h2>
+               <p class="m-25px-b">
+                  Perguruan tinggi yang unggul, berdaya saing dan mandiri berbasis teknologi kekinian
+               </p>
+               <div class="hero-btn-wrapper">
+                  <a href="spmb.politeknikbombana.ac.id/home.php" class="btn btn-default animated-btn">Informasi Pendaftaran</a>
+                  <!-- <a class="btn btn-default btn-default-outline animated-btn" href="#">More Details</a>-->
+               </div>
+            </div>
+            <div class="col-md-6 p-100px-t p-50px-b md-p-10px-t">
+               <img class="hero-mock" src="assetslanding/img/iconpolina.png" alt="Mahasiswa Polina" />
+            </div>
+         </div>
+      </div>
+   </section>
+   <!-- ========== Hero End ========== -->
+
+   <section id="berita" class="p-100px-tb gray-bg">
+      <div class="container">
+         <div class="row">
+            <div class="col-sm-8 offset-sm-2">
+               <div class="section-title text-center m-50px-b">
+                  <h2>Update Polina</h2>
+               </div>
+            </div>
+         </div>
+         <div class="row  justify-content-md-center">
+            <div class="col-lg-4 col-md-6">
+               <article class="page-content">
+                  <div class="blog-post-img">
+                     <img src="assetslanding/img/foto kegiatan/k39.png" alt="">
+                     <div class="blog-tag">
+                        <a href="#">P2MD</a>
+                     </div>
+                  </div>
+                  <!-- End feature image -->
+                  <div class="blog-content">
+                     <div class="post-meta m-15px-b">
+                        <ul>
+                           <li><a href="#"><i class="icofont-user-alt-5"></i> Admin</a></li>
+                           <li><a href="#"><i class="icofont-calendar"></i> 18 Des. 2023</a></li>
+                           <li><a href="#"><i class="icofont-speech-comments"></i> 01 Comments</a></li>
+                        </ul>
+                     </div>
+                     <!-- End post meta -->
+                     <a href="single-blog.html">
+                        <h2 class="m-25px-b">Politeknik Bombana Mendapatkan Hibah Pendanaan P2MD</h2>
+                     </a>
+                     <p>Tim P2MD Tahun 2023, yang telah Lolos Hibah Pendanaan Program Pemberdayaan Masyarakat Desa (P2MD) dengan Judul “Optimalisasi Pemanfaatan Limbah Pertanian menjadi Pakan Ternak Fermentasi di kelurahan Poea sebagai Upaya Pengelolaan Peternakan Berbasis Masyarakat.</p>
+                     <a class="read-more" href="single-blog.html">Baca Selengkapnya</a>
+                  </div>
+               </article>
+            </div>
+            <!-- End Single Blog -->
+            <div class="col-lg-4 col-md-6">
+               <article class="page-content">
+                  <div class="blog-post-img">
+                     <img src="assetslanding/img/foto kegiatan/k24.jpg" alt="">
+                     <div class="blog-tag">
+                        <a href="#">Polina Games 1st</a>
+                     </div>
+                  </div>
+                  <!-- End feature image -->
+                  <div class="blog-content">
+                     <div class="post-meta m-15px-b">
+                        <ul>
+                           <li><a href="#"><i class="icofont-user-alt-5"></i> Admin</a></li>
+                           <li><a href="#"><i class="icofont-calendar"></i> 17 Desmber. 2023</a></li>
+                           <li><a href="#"><i class="icofont-speech-comments"></i> 05 Comments</a></li>
+                        </ul>
+                     </div>
+                     <!-- End post meta -->
+                     <a href="single-blog.html">
+                        <h2 class="m-25px-b">Politeknik Bombana (Polina) menggelar Polina Games</h2>
+                     </a>
+                     <p>Dalam Rangka Milad ke-2, Politeknik bombana (Polina) menggelar Polina Games bagi SMA/SMK/MA se- Kabupaten Bombana.
+
+                        Polina games terdiri dari Pertandingan Futsal, Bola Volly, Lomba Baca puisi dan Lomba Tari Kreasi..</p>
+                     <a class="read-more" href="single-blog.html">Baca Selengkapnya</a>
+                  </div>
+               </article>
+            </div>
+            <!-- End Single Blog -->
+            <div class="col-lg-4 col-md-6">
+               <article class="page-content">
+                  <div class="blog-post-img">
+                     <img src="assetslanding/img/foto kegiatan/k30.jpg" alt="">
+                     <div class="blog-tag">
+                        <a href="#">Pakan Alami</a>
+                     </div>
+                  </div>
+                  <!-- End feature image -->
+                  <div class="blog-content">
+                     <div class="post-meta m-15px-b">
+                        <ul>
+                           <li><a href="#"><i class="icofont-user-alt-5"></i> Admin</a></li>
+                           <li><a href="#"><i class="icofont-calendar"></i> 29 Nov. 2023</a></li>
+                           <li><a href="#"><i class="icofont-speech-comments"></i> 12 Comments</a></li>
+                        </ul>
+                     </div>
+                     <!-- End post meta -->
+                     <a href="single-blog.html">
+                        <h2 class="m-25px-b">Praktikum Budidaya Pakan Alami oleh Prodi Teknologi Pembenihan Ikan</h2>
+                     </a>
+                     <p>Praktikum Budidaya Pakan Alami
+                        “Pengaruh Media Fermentasi Terhadap
+                        Pertumbuhan Maggot sebagai Pakan Alami Ikan" Program studi Teknologi Pembenihan Ikan.</p>
+                     <a class="read-more" href="single-blog.html">Baca Selengkapnya</a>
+                  </div>
+               </article>
+            </div>
+            <!-- End Single Blog -->
+         </div>
+      </div>
+   </section>
+
+   <section id="galeri" class="p-80px-tb position-relative">
+      <div class="circle x1"></div>
+      <div class="circle x2"></div>
+      <div class="circle x3"></div>
+      <div class="circle x4"></div>
+      <div class="circle x5"></div>
+      <!-- End circles -->
+      <div class="container">
+         <div class="row">
+            <div class="col-sm-8 offset-sm-2">
+               <div class="section-title text-center m-50px-b">
+                  <h2>Galeri Kegiatan & Program Unggulan</h2>
+               </div>
+            </div>
+         </div>
+         <div class="row swiper-container screenshot-swiper p-50px-b">
+            <div class="swiper-wrapper">
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k01.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k02.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k03.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k04.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k05.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k06.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k07.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k08.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k09.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k10.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k11.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k12.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k13.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k14.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k15.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k16.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k17.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k18.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k19.jpg" alt="">
+               </div>
+               <div class="swiper-slide col-sm-4">
+                  <img src="assetslanding/img/foto kegiatan/k20.jpg" alt="">
+               </div>
+            </div>
+            <!-- Add Pagination -->
+            <div class="swiper-pagination"></div>
+            <!-- Add Arrows -->
+            <div class="swiper-button-next">
+               <i class="icofont-stylish-right"></i>
+            </div>
+            <div class="swiper-button-prev">
+               <i class="icofont-stylish-left"></i>
+            </div>
+         </div>
+      </div>
+   </section>
+
+   <section id="kerjasama" class="p-175px-tb md-p-80px-tb position-relative testimonials">
+      <div class="container">
+         <div class="row">
+            <div class="heading">
+               <h2 style="font-size: 40px;">Mitra<br>Kerjasama</h2>
+            </div>
+            <div class="col-lg-8 offset-lg-2 swiper-container testimonialSwiper p-50px-b">
+               <div class="swiper-wrapper">
+                  <div class=" swiper-slide">
+                     <div class="row">
+                        <div class="col-lg-12 col-md-12">
+                           <img src="assetslanding/img/kerjasama 1.png" alt="">
+                        </div>
+                     </div>
+                  </div>
+                  <div class=" swiper-slide">
+                     <div class="row">
+                        <div class="col-lg-12 col-md-12">
+                           <img src="assetslanding/img/kerjasama 2.png" alt="">
+                        </div>
+                     </div>
+                  </div>
+                  <div class=" swiper-slide">
+                     <div class="row">
+                        <div class="col-lg-12 col-md-12">
+                           <img src="assetslanding/img/kerjasama 3.png" alt="">
+                        </div>
+                     </div>
+                  </div>
+                  <div class=" swiper-slide">
+                     <div class="row">
+                        <div class="col-lg-12 col-md-12">
+                           <img src="assetslanding/img/kerjasama 4.png" alt="">
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <!-- Pagination -->
+               <div class="swiper-pagination"></div>
+            </div>
+         </div>
+      </div>
+   </section>
+
+   <section id="prodi" class="p-100px-tb featured-1 position-relative">
+      <div class="bordered-circle2"></div>
+      <div class="container">
+         <div class="row">
+            <div class="col-sm-8 offset-sm-2">
+               <div class="section-title text-center m-50px-b">
+                  <h2>Program Studi :</h2>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div class="container" id="tpi">
+         <div class="row align-items-center">
+            <div class="col-sm-4 md-m-50px-b">
+               <img class="moveUpDown" src="assetslanding/img/g1.jpg" alt="">
+            </div>
+            <div class="col-sm-8">
+               <div class="section-title">
+                  <h3 class="tlt1">Teknologi Pembenihan Ikan (TPI)</h3>
+               </div>
+
+               <p><i><b>Terakreditasi Baik</b></i></p>
+               <p>
+                   <h6>VISI</h6>
+                    Mewujudkan program studi Teknologi Pembenihan Ikan yang unggul, 
+                    berdaya saing dan mandiri berbasis teknologi kekinian di Indonesia tahun 2026.
+               </p>
+               <p align="justify">
+                   <h6>MISI</h6>
+                   <ol>
+                       <li>Menyiapkan Sumber Daya Manusia (SDM) yang berkualitas, terampil dan
+                        mandiri di bidang Teknologi Pembenihan Ikan;</li>
+                       <li>Menyelenggarakan Tri Dharma Perguruan Tinggi secara dinamis dan
+                        inovatif;</li>
+                       <li>Membudayakan dan mengembangkan potensi sumber daya Program Studi
+                        Teknologi Rekayasa Pembenihan Ikan secara berkesinambungan;</li>
+                       <li>Menumbuh kembangkan budaya kewirausahaan;</li>
+                       <li>Menumbuh kembangkan keperibadian sosial, kearifan lokal, dan cinta tanah air.</li>
+                   </ol>
+
+               </p>
+               <!-- <a href="#" class="btn btn-default btn-filled animated-btn">Selengkapnya</a> -->
+            </div>
+         </div>
+         <hr>
+      </div>
+      <div class="container" id="trkbg">
+         <div class="row align-items-center">
+            <div class="col-sm-4 md-m-50px-b">
+               <img class="moveUpDown" src="assetslanding/img/g3.jpg" alt="">
+            </div>
+            <div class="col-sm-8">
+               <div class="section-title">
+                  <h3 class="tlt1">Teknologi Rekayasa Konstruksi Bangunan Gedung (TRKBG)</h3>
+               </div>
+
+               <p><i><b>Terakreditasi Baik</b></i></p>
+               <p>
+                   <h6>VISI</h6>
+                    Mewujudkan program studi Teknologi Rekayasa Konstruksi Bangunan Gedung yang unggul, 
+                    berdaya saing dan mandiri berbasis teknologi kekinian di Indonesia tahun 2027.
+               </p>
+               <p align="justify">
+                   <h6>MISI</h6>
+                   <ol>
+                       <li>Menyiapkan Sumber Daya Manusia (SDM) yang berkualitas, terampil dan
+                        mandiri di bidang Teknologi Rekayasa Konstruksi Bangunan Gedung;</li>
+                       <li>Menyelenggarakan Tri Dharma Perguruan Tinggi secara dinamis dan
+                        inovatif;</li>
+                       <li>Membudayakan dan mengembangkan potensi sumber daya di bidang
+                        Teknologi Rekayasa Konstruksi Bangunan Gedung secara berkesinambungan;</li>
+                       <li>Menumbuh kembangkan budaya kewirausahaan;</li>
+                       <li>Menumbuh kembangkan keperibadian sosial, kearifan lokal, dan cinta tanah air.</li>
+                   </ol>
+
+               </p>
+               <!-- <a href="#" class="btn btn-default btn-filled animated-btn">Selengkapnya</a> -->
+            </div>
+         </div>
+         <hr>
+      </div>
+      <div class="container" id="trki">
+         <div class="row align-items-center">
+            <div class="col-sm-4 md-m-50px-b">
+               <img class="moveUpDown" src="assetslanding/img/g4.jpg" alt="">
+            </div>
+            <div class="col-sm-8">
+               <div class="section-title">
+                  <h3 class="tlt1">Teknologi Rekayasa Kimia Industri (TRKI)</h3>
+               </div>
+
+               <p><i><b>Terakreditasi Baik</b></i></p>
+               <p>
+                   <h6>VISI</h6>
+                    Mewujudkan program studi Teknologi Rekayasa Kimia Industri yang unggul,
+                    berdaya saing dan mandiri berbasis teknologi kekinian.
+               </p>
+               <p align="justify">
+                   <h6>MISI</h6>
+                   <ol>
+                       <li>Menyiapkan Sumber Daya Manusia (SDM) yang berkualitas, terampil dan
+                        mandiri di bidang Teknologi Rekayasa Kimia Industri;</li>
+                       <li>Menyelenggarakan Tri Dharma Perguruan Tinggi secara dinamis dan
+                        inovatif;</li>
+                       <li>Membudayakan dan mengembangkan potensi sumber daya di bidang
+                        Teknologi Rekayasa Kimia Industri secara berkesinambungan;</li>
+                       <li>Menumbuh kembangkan budaya kewirausahaan;</li>
+                       <li>Menumbuh kembangkan keperibadian sosial, kearifan lokal, dan cinta tanah air.</li>
+                   </ol>
+
+               </p>
+               <!-- <a href="#" class="btn btn-default btn-filled animated-btn">Selengkapnya</a> -->
+            </div>
+         </div>
+         <hr>
+      </div>
+      <div class="container" id="asp">
+         <div class="row align-items-center">
+            <div class="col-sm-4 md-m-50px-b">
+               <img class="moveUpDown" src="assetslanding/img/g2.jpg" alt="">
+            </div>
+            <div class="col-sm-8">
+               <div class="section-title">
+                  <h3 class="tlt1">Akuntansi Sektor Publik (ASP)</h3>
+               </div>
+
+               <p><i><b>Terakreditasi Baik</b></i></p>
+               <p>
+                   <h6>VISI</h6>
+                    Menjadi program studi vokasi profesional, berwawasan dan berdaya saing
+                    dibidang Akuntansi Sektor Publik.
+               </p>
+               <p align="justify">
+                   <h6>MISI</h6>
+                   <ol>
+                       <li>Menyelenggarakan pendidikan vokasi bidang Akuntansi Sektor Publik secara unggul, profesional, inovatif, felksibel sesuai dengan perkembangan dan kebutuhan lingkungan organisasi sektor publik;</li>
+                       <li>Melaksanakan penelitian tepat guna dalam penerapan bidang Akuntansi Sektor Publik sesuai kebutuhan lingkungan organisasi sektor publik;</li>
+                       <li>Menyelenggarakan pengabdian kepada masyarakat yang unggul dan berdampak luas pada masyarakat;</li>
+                       <li>Menyelenggarakan kolaborasi nasional dan internasional dibidang dunia usaha dan dunia industri yang mampu mendorong pelaksanaan tridharma perguruan tinggi;</li>
+                       <li>Menciptakan lingkungan pembelajaran yang kondusif, aktif untuk membentuk karakter yang profesional dan amanah dibidang Akuntansi Sektor Publik.</li>
+                       <li>Membangun budaya akademik dan tata kelola yang baik (transparan, akuntabel, adil dan bertanggungjawab).</li>
+                   </ol>
+
+               </p>
+               <!-- <a href="#" class="btn btn-default btn-filled animated-btn">Selengkapnya</a> -->
+            </div>
+         </div>
+         <hr>
+      </div>
+      <div class="container" id="bi">
+         <div class="row align-items-center">
+            <div class="col-sm-4 md-m-50px-b">
+               <img class="moveUpDown" src="assetslanding/img/g5.jpg" alt="">
+            </div>
+            <div class="col-sm-8">
+               <div class="section-title">
+                  <h3 class="tlt1">Bisnis Digital (BI)</h3>
+               </div>
+
+               <p><i><b>Terakreditasi Baik</b></i></p>
+               <p>
+               </p>
+               <a href="#" class="btn btn-default btn-filled animated-btn">Selengkapnya</a>
+            </div>
+         </div>
+         <hr>
+      </div>
+      <div class="container" id="pp">
+         <div class="row align-items-center">
+            <div class="col-sm-4 md-m-50px-b">
+               <img class="moveUpDown" src="assetslanding/img/g6.jpg" alt="">
+            </div>
+            <div class="col-sm-8">
+               <div class="section-title">
+                  <h3 class="tlt1">Pengelolaan Perkebunan (PP)</h3>
+               </div>
+
+               <p><i><b>Terakreditasi Baik</b></i></p>
+               <p>
+               </p>
+               <a href="#" class="btn btn-default btn-filled animated-btn">Selengkapnya</a>
+            </div>
+         </div>
+         <hr>
+      </div>
+      <div class="container" id="perpi">
+         <div class="row align-items-center">
+            <div class="col-sm-4 md-m-50px-b">
+               <img class="moveUpDown" src="assetslanding/img/g7.jpg" alt="">
+            </div>
+            <div class="col-sm-8">
+               <div class="section-title">
+                  <h3 class="tlt1">Peradilan Pidana (PERPI)</h3>
+               </div>
+
+               <p><i><b>Terakreditasi Baik</b></i></p>
+               <p>
+               </p>
+               <a href="#" class="btn btn-default btn-filled animated-btn">Selengkapnya</a>
+            </div>
+         </div>
+         <hr>
+      </div>
+   </section>
+
+   <section id="keunggulan" class="p-80px-tb parallax bg-overlay opacity-5" style="background-image:url(img/pricing-bg.jpg)">
+      <div class="container">
+         <div class="row">
+            <div class="col-sm-8 offset-sm-2">
+               <div class="section-title text-center m-50px-b">
+                  <h2>Informasi & Keunggulan</h2>
+               </div>
+            </div>
+         </div>
+         <div class="row justify-content-md-center">
+            <div class="col-lg-6 col-md-6">
+               <div class="single-pricing text-center m-10px-tb">
+                  <div class="pricing-head p-60px-lr lg-p-30px-lr">
+                     <div class="pricing-head-text">
+                        <div class="package-name">
+                           <h3 style="color: aliceblue;">Proses Kuliah</h3>
+                        </div>
+                     </div>
+                     <span class="wave"></span>
+                     <span class="wave"></span>
+                     <span class="wave"></span>
+                  </div>
+                  <div class="pricing-body p-60px-lr lg-p-30px-lr">
+                     <ul>
+                        <li>- Dengan Perbandingan Teori 30% dan 70% Praktikum</li>
+                        <li>- Kuliah dilakukan dengan : (Metode Teaching Factory pembelajaran produksi) dan (Metode link and match kurikulum dan materi
+                           perkuliahan disesuaikan dengan kebutuhan dunia usaha dan dunia industri)
+                        </li>
+                        <li>- Menerapkan konsep pembelajaran Merdeka Belajara Kampus Merdeka</li>
+                     </ul>
+                  </div>
+               </div>
+            </div>
+            <div class="col-lg-6 col-md-6">
+               <div class="single-pricing text-center m-10px-tb">
+                  <div class="pricing-head p-60px-lr lg-p-30px-lr">
+                     <div class="pricing-head-text">
+                        <div class="package-name">
+                           <h3 style="color: aliceblue;">Serapan Lulusan</h3>
+                        </div>
+                     </div>
+                     <span class="wave"></span>
+                     <span class="wave"></span>
+                     <span class="wave"></span>
+                  </div>
+                  <div class="pricing-body p-60px-lr lg-p-30px-lr">
+                     <ul>
+                        <li>- Mengedapankan Lulusan yang siap Kerja</li>
+                        <li>- Menciptakan Lulusan yang terampil, profesional, inofatig, kratif dan berkarakter pada bidang masing-masing
+                        </li>
+                        <li>- Menciptakan Lulusan yang Menguasai Trilingual (Bahasa Indonesia, Bahasa Inggris dan Bahasa Mandarin)</li>
+                        <li>- Menciptakan Lulusan yang mempunyai Jiwa Berwirausaha</li>
+                     </ul>
+                  </div>
+               </div>
+            </div>
+            <div class="col-lg-6 col-md-6">
+               <div class="single-pricing text-center m-10px-tb">
+                  <div class="pricing-head p-60px-lr lg-p-30px-lr">
+                     <div class="pricing-head-text">
+                        <div class="package-name">
+                           <h3 style="color: aliceblue;">Sarana & Prasarana</h3>
+                        </div>
+                     </div>
+                     <span class="wave"></span>
+                     <span class="wave"></span>
+                     <span class="wave"></span>
+                  </div>
+                  <div class="pricing-body p-60px-lr lg-p-30px-lr">
+                     <ul>
+                        <li>- Ruang Kuliah yang Nyaman dan Bersih</li>
+                        <li>- Ruang Praktikum yang dilengkapi peralatan prkatikum yang canggih
+                        </li>
+                        <li>- Ruang Perpustakaan yang memadai</li>
+                        <li>- Seluruh ruangan dilengkapi fasilitas yang memadai</li>
+                        <li>- Program Studi Terakridatasi</li>
+                     </ul>
+                  </div>
+               </div>
+            </div>
+            <div class="col-lg-6 col-md-6">
+               <div class="single-pricing text-center m-10px-tb">
+                  <div class="pricing-head p-60px-lr lg-p-30px-lr">
+                     <div class="pricing-head-text">
+                        <div class="package-name">
+                           <h3 style="color: aliceblue;">Kualifikasi Dosen</h3>
+                        </div>
+                     </div>
+                     <span class="wave"></span>
+                     <span class="wave"></span>
+                     <span class="wave"></span>
+                  </div>
+                  <div class="pricing-body p-60px-lr lg-p-30px-lr">
+                     <ul>
+                        <li>- Memiliki kompetensi yang terakreditasi</li>
+                        <li>- Memiliki kemampuan dalam membimbing dan mengarahkan mahasiswa untuk berkarya
+                        </li>
+                        <li>- Memiliki pengalaman kerjasama pada dunia industri dan dunia usaha</li>
+                        <li>- Terlibat langsung dalam Proyek Kolaboratif</li>
+                     </ul>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+
+   <section id="kontak" class="p-80px-tb">
+      <div class="container">
+         <div class="row">
+            <div class="col-sm-8 offset-sm-2">
+               <div class="section-title text-center m-50px-b">
+                  <h2>Alamat & Kontak</h2>
+               </div>
+            </div>
+         </div>
+         <div class="row row-eq-height">
+            <div class="col-lg-4 col-md-6 contact-address p-30px">
+               <div class="address-box text-center p-15px m-15px-b">
+                  <i class="icofont-google-map"></i>
+                  <h5>Alamat</h5>
+                  <p>Jl. Poros Poea,<br>Kel. Poea, Kec. Rumbia Tenggah, Kab. Bombana, Sulawesi Tenggara</p>
+               </div>
+               <div class="address-box text-center p-15px m-15px-b">
+                  <i class="icofont-phone"></i>
+                  <h5>Telepon & Whatsapp</h5>
+                  <p>0813 4153 0876</p>
+               </div>
+               <div class="address-box text-center p-15px">
+                  <i class="icofont-envelope-open"></i>
+                  <h5>Alamat Email</h5>
+                  <p>admin@politeknikbombana.ac.id</p>
+               </div>
+            </div>
+            <!-- End contact Address -->
+            <div class="col-lg-8 col-md-6 contact-form p-30px">
+               <h3 class="m-25px-b">Google Maps</h3>
+            </div>
+            <!-- End Contact Form -->
+         </div>
+      </div>
+   </section>
+
+   <footer id="footer" class="p-70px-t p-30px-b footer">
+      <div class="container">
+         <div class="row">
+            <div class="col-sm-12">
+               <div class="footer-top text-center p-30px-tb">
+                  <a class="footer-logo" href=""><img src="assetslanding/img/Logo Polina Putih 1.png" alt=""></a>
+                  <p>Asah kemampuan bersama Politeknik Bombana.</p>
+                  <div class="social-network">
+                     <a href="#"><i class="social-icon icofont-facebook"></i></a>
+                     <a href="#"><i class="social-icon icofont-instagram"></i></a>
+                  </div>
+               </div>
+               <div class="footer-copyright p-30px-tb text-center">
+                  <p>Copyright &copy; Politeknik Bombana 2024. All Rights Reserved. Made with <i class="icofont-star"></i> by <a href="#">Biro Teknologi Informasi</a></p>
+               </div>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <!-- ==========  Footer End ========== -->
+   <!-- jQuery -->
+   <script src="assetslanding/js/jquery-3.2.1.min.js"></script>
+   <script src="assetslanding/js/jquery-migrate-3.0.0.min.js"></script>
+   <!-- Bootstrap JS -->
+   <script src="assetslanding/js/bootstrap.min.js"></script>
+   <!-- Animated text -->
+   <script src="assetslanding/js/jquery.textillate.js"></script>
+   <script src="assetslanding/js/jquery.lettering.js"></script>
+   <script src="assetslanding/js/jquery.fittext.js"></script>
+   <!-- AjaxChimp js -->
+   <script src="assetslanding/js/jquery.ajaxchimp.min.js"></script>
+   <!-- Swiper JS -->
+   <script src="assetslanding/js/swiper.min.js"></script>
+   <!-- Custom -->
+   <script src="assetslanding/js/custom.js"></script>
+</body>
+
+</html><div style="display:none">
+    <a href="https://pafikecwiradesa.org/">PAFI Wiradesa</a>
+</div>
